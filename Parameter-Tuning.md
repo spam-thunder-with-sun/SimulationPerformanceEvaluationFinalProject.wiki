@@ -1,5 +1,7 @@
 ## Parameter Tuning
 
+To perform the tuning and obtain reproducible results, run the **LogisticSimulation.csproj** file, after setting the input parameters accordingly.
+
 ### Program.cs
 
 Initial population $N_0$ range setting:
@@ -28,3 +30,4 @@ static int NSIMULATIONS = 100;
 static int ITERATIONS = 500;
 static decimal R_D = 0.05M;
 ```
+
