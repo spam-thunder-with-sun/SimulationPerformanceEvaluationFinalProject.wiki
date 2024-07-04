@@ -1,3 +1,5 @@
+## Mersenne-Twister Test
+
 To perform the test and obtain reproducible results, run the **MersenneTwistertest.csproj** file, after setting the input parameters accordingly.
 
 ### Program.cs
