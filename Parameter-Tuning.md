@@ -33,4 +33,10 @@ static decimal R_D = 0.05M;
 
 A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the output test, analyzed by the **tuning.m** main Matlab file.
 
+### Parameter space exploration
+
+Supplementary table 1, referring to footnote 6:
+
+> 95% confidence intervals (computed with the Bootstrap method) of 5200 observed L (iteration grand mean) values, for each setting, are given in Supplementary Table 1.
+
 [SupplementaryTable1.csv](https://github.com/user-attachments/files/16100984/SupplementaryTable1.csv)
