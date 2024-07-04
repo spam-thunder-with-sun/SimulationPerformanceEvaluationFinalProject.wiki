@@ -31,3 +31,6 @@ static int ITERATIONS = 500;
 static decimal R_D = 0.05M;
 ```
 
+A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the output test, analyzed by the **tuning.m** main Matlab file.
+
+[SupplementaryTable1.csv](https://github.com/user-attachments/files/16100984/SupplementaryTable1.csv)
