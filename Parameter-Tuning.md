@@ -1,5 +1,3 @@
-## Parameter Tuning
-
 To perform the tuning and obtain reproducible results, run the **LogisticSimulation.csproj** file, after setting the input parameters accordingly.
 
 ### Program.cs
