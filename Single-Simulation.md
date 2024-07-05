@@ -11,3 +11,5 @@ static int ITERATIONS = 500;
 ```
 
 The **header.txt** and **data.txt** files, containing respectively the parameters' setting and the corresponding data points, is the simulation output, analyzed by the **outputAnalysis.m** main Matlab file.
+
+### C. Single simulation output analysis
