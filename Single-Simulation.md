@@ -10,7 +10,13 @@ static int NSIMULATIONS = 1000;
 static int ITERATIONS = 500;
 ```
 
-The **header.txt** and **data.txt** files, containing respectively the parameters' setting and the corresponding data points, is the simulation output, analyzed by the **outputAnalysis.m** main Matlab file.
+The **header.txt** and **data.txt** files, containing respectively the parameters' setting and the corresponding data points, is the simulation output, analyzed by the **outputAnalysis.m** main Matlab file, with the following ordered list of function calls:
+1. compareExpGrowths.m
+2. plotLogSForCurve.m
+3. phasePlot.m
+4. compareLogGrowths.m
+5. compareLogFittedGrowths.m
+6. plotLogSimulation.m
 
 ### C. Single simulation output analysis
 
