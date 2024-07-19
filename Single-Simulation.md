@@ -15,8 +15,8 @@ The **header.txt** and **data.txt** files, containing respectively the parameter
 2. plotLogSForCurve.m
 3. phasePlot.m
 4. compareLogGrowths.m
-5. compareLogFittedGrowths.m
-6. plotLogSimulation.m
+5. plotLogSimulation.m
+6. plotLogIteration.m
 
 ### C. Single simulation output analysis
 
