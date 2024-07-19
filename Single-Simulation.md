@@ -12,7 +12,7 @@ static int ITERATIONS = 500;
 
 The **header.txt** and **data.txt** files, containing respectively the parameters' setting and the corresponding data points, is the simulation output, analyzed by the **outputAnalysis.m** main Matlab file, with the following ordered list of function calls:
 
-```
+
 1. compareExpGrowths.m
 2. plotLogSForCurve.m
 3. phasePlot.m
@@ -23,7 +23,7 @@ The **header.txt** and **data.txt** files, containing respectively the parameter
    * isInCI.m
    * plotBarCI.m
 8. compareLogFittedGrowths.m
-```
+9. gillespie.m
 
 ### C. Single simulation output analysis
 
