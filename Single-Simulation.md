@@ -24,6 +24,8 @@ The **header.txt** and **data.txt** files, containing respectively the parameter
    * plotBarCI.m
 8. compareLogFittedGrowths.m
 9. gillespie.m
+10. compareResiduals.m
+11. compareGillespieResiduals.m
 
 ### C. Single simulation output analysis
 
