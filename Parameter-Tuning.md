@@ -29,7 +29,11 @@ static int ITERATIONS = 500;
 static decimal R_D = 0.05M;
 ```
 
-A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the tuning output, analyzed by the **tuning.m** main Matlab file.
+A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the tuning output, analyzed by the **tuning.m** main Matlab file, with the following ordered list of function calls:
+
+1. getTuningOutput.m
+2. miniBootstrap.m
+3. getParamPlots.m
 
 ### A. Parameter space exploration
 
