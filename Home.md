@@ -8,7 +8,9 @@ We have implemented a reproducible pipeline of work, consisting in the time-driv
 
 ## Download and Re-use
 
-The code of **Mersenne-Twister Test**, **Parameter Tuning** and **Single Simulation** was developed using Microsoft Visual Studio 2022 (.NET6 framework and C# programming language) on Windows 11 operating system. The code of the corresponding output analysis, was developed using Matlab R2024a Update 2(24.1.0.2578822) on macOS Sonoma 14.5 operating system. The following Matlab add-ons are required:
+The code of **Mersenne-Twister Test**, **Parameter Tuning** and **Single Simulation** was developed using Microsoft Visual Studio 2022 (.NET6 framework and C# programming language) on Windows 11 operating system. The code of the corresponding output analysis, was developed using Matlab R2024a Update 2(24.1.0.2578822) on macOS Sonoma 14.5 operating system. 
+
+The following Matlab add-ons are required:
 * [Econometrics Toolbox v24.1](https://www.mathworks.com/help/releases/R2024a/econ/index.html) (Install Date: 9 May 2024)
 * Fit Logistic Curve to a Data Set v1.1.0.0 (Install Date: 6 August 2023)
 * New Desktop for MATLAB (Beta) for Mac users (Install Date: 9 May 2024)
