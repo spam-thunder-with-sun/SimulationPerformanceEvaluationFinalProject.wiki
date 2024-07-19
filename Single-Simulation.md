@@ -20,7 +20,7 @@ The **header.txt** and **data.txt** files, containing respectively the parameter
 7. compareMeansModels.m
    * isInCI.m
    * plotBarCI.m
-8. 
+8. compareLogFittedGrowths.m
 
 
 ### C. Single simulation output analysis
