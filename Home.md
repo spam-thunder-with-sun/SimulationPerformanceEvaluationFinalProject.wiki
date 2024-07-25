@@ -4,7 +4,7 @@ Welcome to the SimulationPerformanceEvaluationFinalProject wiki!
 
 We have implemented a reproducible pipeline of work, consisting in the time-driven simulation of discrete logistic growth based on the corresponding master equation, focusing on demographic variation under a carrying capacity limit. The mathematical modelling that led to the stochastic implementation is presented in a step-by-step fashion to statistically ground the designed simulation in the attached paper, titled *Mathematical Modelling and Simulation of Logistic Growth: Theory Versus Experiment*, that also describes the complete pipeline of work, to which this wiki is related. Tuning of the main parameters was performed to choose an accurate single simulation scenario. On the latter, output analysis and benchmarking with the state-of-the-art Gillespie algorithm was perform to assess statistical significance of the proposed simulation and discrepancies between the continuous and discrete logistic growth models.
 
-[Mathematical Modelling and Simulation of Logistic Growth: Theory Versus Experiment](SPE_Final_Project_Report.pdf)
+[Mathematical Modelling and Simulation of Logistic Growth: Theory Versus Experiment](https://github.com/spam-thunder-with-sun/SimulationPerformanceEvaluationFinalProject/blob/1e73a3676ba50368806e4d604a4c3b0193358362/SPE_Final_Project_Report.pdf)
 
 ## Download and Re-use
 
